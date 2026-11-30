@@ -1,0 +1,1 @@
+{"description":"VLESS over WebSocket server for Render free tier (Oregon, US exit)","engines":{"node":">=18"},"main":"server.js","name":"vless-render","scripts":{"start":"node server.js"},"version":"1.0.0"}
